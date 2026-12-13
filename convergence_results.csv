@@ -1,0 +1,4 @@
+Sampler,Max R-hat,Min Bulk ESS,Parameters Above 1.01
+2025 Gibbs,1.02,379.0,1
+Five-Year Gibbs,1.06,67.0,13
+Five-Year Blocked Gibbs,1.01,519.0,0
